@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AlarmActivity"
+    android:background="@color/green"
+
+    >
+
+    <TextView android:text="Будильник"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:textSize="24dp"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="22dp"
+        android:textColor="@color/white"
+        android:layout_alignParentTop="true" />
+
+   <androidx.appcompat.widget.AppCompatImageButton
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:src="@drawable/kk"
+       android:layout_marginTop="22dp"
+       android:background="@color/green"
+       android:layout_alignParentRight="true"
+       android:layout_marginRight="21dp"
+       ></androidx.appcompat.widget.AppCompatImageButton>
+
+
+    <TextView android:text="07:30"
+
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:textSize="48dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="97dp"
+        android:layout_marginLeft="20dp"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif"
+         />
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/pp"
+        android:layout_marginTop="101dp"
+        android:layout_marginLeft="243dp"
+android:background="@color/green"
+
+
+
+        ></androidx.appcompat.widget.AppCompatImageButton>
+
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="249dp"
+        android:layout_marginTop="110dp"
+        android:src="@drawable/dedy"
+android:background="#FF9B85"
+
+        ></androidx.appcompat.widget.AppCompatImageButton>
+
+
+
+
+    <TextView android:text="08:00"
+
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:textSize="48dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="169dp"
+        android:layout_marginLeft="20dp"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif"
+        />
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="243dp"
+        android:layout_marginTop="173dp"
+        android:src="@drawable/hhh"
+
+        android:background="@color/green"
+
+
+        ></androidx.appcompat.widget.AppCompatImageButton>
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="300dp"
+        android:layout_marginTop="184dp"
+        android:src="@drawable/dedy"
+        android:background="#AAF683"
+
+
+        ></androidx.appcompat.widget.AppCompatImageButton>
+
+<androidx.appcompat.widget.AppCompatImageButton
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:src="@drawable/buttonbudil"
+    android:layout_marginTop="504dp"
+    android:layout_marginLeft="115px"
+    android:background="@color/green"></androidx.appcompat.widget.AppCompatImageButton>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="добавить будильник"
+        android:layout_marginTop="510dp"
+        android:layout_marginLeft="105dp"
+        android:textSize="20dp"
+        android:fontFamily="sans-serif"
+        android:textColor="@color/white">
+
+    </TextView>
+
+
+
+</RelativeLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/green"
+    android:columnCount="2"
+    android:rowCount="4"
+
+    >
+
+
+
+  <TextView  android:text="календарь"
+      android:layout_marginLeft="20dp"
+      android:layout_column="0"
+      android:layout_row="0"
+      android:textColor="@color/white"
+      android:textSize="24dp"
+      android:fontFamily="sans-serif-medium"
+
+      ></TextView>
+<androidx.appcompat.widget.AppCompatImageButton
+    android:src="@drawable/kk"
+    android:layout_column="0"
+    android:layout_row="0"
+    android:layout_marginLeft="340dp"
+    android:background="@color/green"
+    >
+
+</androidx.appcompat.widget.AppCompatImageButton>
+
+    <CalendarView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_row="1"
+        android:layout_column="1"
+        android:layout_marginTop="51dp"
+        android:accessibilityHeading="true"
+        android:dateTextAppearance="@style/TextSizeLar"
+        android:minDate="05/05/2025"
+        android:selectedWeekBackgroundColor="@color/white"
+        android:textDirection="@style/TextSizeLar"
+        android:theme="@style/calendarviewcastom"
+        android:weekDayTextAppearance="@style/calendarviewdata"
+        android:weekNumberColor="#F44336"
+        android:layout_marginLeft="-360dp"></CalendarView>
+
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:src="@drawable/bb"
+        android:layout_row="0"
+        android:layout_marginTop="600dp"
+        android:layout_marginLeft="46dp"
+        android:background="@color/green"></androidx.appcompat.widget.AppCompatImageButton>
+
+
+
+</GridLayout>
